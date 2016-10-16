@@ -3,4 +3,4 @@ Home
 
 Application
 * [Development](https://github.com/nsobczak/SpacePigFighter/wiki/Development)
-* [Le jeu](https://github.com/nsobczak/SpacePigFighter/wiki/The-Game)
+* [The game](https://github.com/nsobczak/SpacePigFighter/wiki/The-Game)
