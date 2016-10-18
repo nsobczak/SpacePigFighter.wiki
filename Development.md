@@ -2,4 +2,4 @@
 
 Each player plays when it is its turn.
 
-Here is the UML diagram:![UMLdiagram](https://github.com/nsobczak/SpacePigFighter/blob/master/Images/UMLdiagramme.png)
+Here is the UML diagram of the program:![UMLdiagram](https://github.com/nsobczak/SpacePigFighter/blob/master/Images/UMLdiagramme.png)
