@@ -67,3 +67,96 @@ meteorites. They can be located to 8 different positions that correspond to each
 During the 1st part of the game, each player try to find the location of the other one’s spacecraft. Of course
 he has to avoid meteorites that decrease the life. Once one player find the other one, part 2 of the game is started.
 
+
+#### UFO class
+It is an abstract class. It was created in order to manage position of both meteorites en spacecrafts. That’s why
+Meteorite class and Spacecraft class both extends UFO abstract class.
+
+To manage location, an UFO has an attribute location. We also created function which make us be able to
+manage location. Constructor was overloaded in order to create a UFO default position (000) or take the position in parameter.
+
+
+#### PositionsCube enumeration
+
+This enumeration enumerates all available positions in a cube. These positions match each corner of the cube.
+They are coordinates.
+
+
+#### Meteorites
+
+There are 3 meteorites in each cube. A Meteorite has size which can be one from the MeteoriteSize enumeration.
+The size impact the amount of life to withdraw to an animal if a player collides a meteorite.
+
+
+#### MeteoriteSize
+
+This enumeration enumerates all existing meteorite size.
+
+
+#### Spacecraft
+
+There is one spacecraft in each cube. Spacecraft class has a color and an Animal. The spacecraft can be damaged
+by a meteorite. A damaged spacecraft means its animal life decreases.
+
+
+### Part2
+
+#### Animal class
+
+It is an abstract class.
+
+
+#### WithWings class
+
+It is an abstract class which extends animal class. It overrides attack() function to caracterize it by the way the animal attack (with paws or with wings).
+
+
+#### WithPaws class
+
+It is an abstract class which extends animal class. It overrides attack() function to caracterize it by the way the animal attack (with paws or with wings).
+
+
+#### Bear class
+
+Bear is an animal with paws. That’s why it extends WithPaws abstract class. It overrides attack(), specialAction() and scream() functions. Since Bear is a fierce animal, it implements BeFierce interface and overrides beFierce() function.
+
+
+#### Chicken class
+
+Chicken is an animal with paws. That’s why it extends WithWings abstract class. It overrides attack(), specialAction() and scream() functions. Since Chicken is a fierce animal, it implements BeFierce interface and overrides beFierce() function.
+
+
+#### Duck class
+
+Duck is an animal with paws. That’s why it extends WithWings abstract class. It overrides attack(), specialAction() and scream() functions.
+
+
+#### Pig class
+
+Pig is an animal with paws. That’s why it extends WithPaws abstract class. It overrides attack(), specialAction() and scream() functions.
+
+
+#### Tiger class
+Tiger is an animal with paws. That’s why it extends WithPaws abstract class. It overrides attack(), specialAction() and scream() functions. Since Tiger is a fierce animal, it implements BeFierce interface and overrides beFierce() function.
+
+
+#### BeFierce interface
+
+This interface was created to caracterize scream of some animals that are said to be fierce. It contains 1 function, beFierce() function.
+
+
+#### Offensif class
+Each animal has an offensive stuff which gives it a force bonus. Offensif class is here to do that. It has force bonus value and constants that defines existing offensive stuff.
+
+
+#### Defensif class
+
+Each animal has an defensive stuff which gives it a force bonus. Defensif class is here to do that. It has force bonus value and constants that defines existing defensive stuff.
+
+
+#### Set the game
+
+- set Player class for each player.
+- set Space class with 2 CubeEnvironment (1 for each player). Each CubeEnvironment is set with 3 meteorites
+and 1 spacecraft.
+- set FightArea class with 2 pigs. Each pig is initialized with stuff selected by the player.
