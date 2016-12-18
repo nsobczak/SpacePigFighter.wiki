@@ -15,6 +15,8 @@ When you enter the terminal, your welcome to choose your pig pseudo and color, y
 
 ### Animal class
 
+Here are the animal classes :
+
 |Animal class | life | force | resistance | special attack |
 |---|---|---|---|---|
 |Bear | mid | mid | big | damageAnnulation |
@@ -34,21 +36,26 @@ When you enter the terminal, your welcome to choose your pig pseudo and color, y
 
 ### Animal specialAttack
 
-- damageAnnulation
-- moreDamage
-- paralyze foe which can't attack next turn
-- tripleAttack, 1 turn to charge
-- fly, dodge current attack and attack next turn
+- Bear : damageAnnulation
+- Pig : moreDamage
+- Tiger : paralyze foe which can't attack next turn
+- Chicken : tripleAttack, 1 turn to charge
+- Duck : fly, dodge current attack and attack next turn
 
 
 ### Meteorites malus
-- small : -20 hp
-- medium : -50 hp
-- big : -100 hp
+
+|Size | Malus |
+|---|---|
+| small | -20 hp |
+| medium | -50 hp |
+| big | -100 hp |
 
 
 ### Stuff choice
-You have 2 skill points to share between offensif and defensif stuff. You may choose to boost your attack at the expense of the your defense or to boost your defense at the expense of the your attack. Unless you prefer to choose a well balanced build.
+You have 2 skill points to share between offensif and defensif stuff. You may choose to boost your attack at the
+expense of the your defense or to boost your defense at the expense of the your attack. Unless you prefer to
+choose a well balanced build.
 
 |Build | Attack points | Defense points |
 |---|---|---|
