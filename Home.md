@@ -7,8 +7,8 @@ Space Pig Fighter is a game developed in JAVA.
 
 ## Links
 
-|Application|
-|---|
-|[The Game](https://github.com/nsobczak/SpacePigFighter/wiki/The-Game)|
-|[Story](https://github.com/nsobczak/SpacePigFighter/wiki/Story)|
-|[Development](https://github.com/nsobczak/SpacePigFighter/wiki/Development)|
+|Application|Description|
+|---|---|
+|[The Game](https://github.com/nsobczak/SpacePigFighter/wiki/The-Game)|How to play and rules|
+|[Story](https://github.com/nsobczak/SpacePigFighter/wiki/Story)|What happens when you launch the game|
+|[Development](https://github.com/nsobczak/SpacePigFighter/wiki/Development)|UML and class description|
