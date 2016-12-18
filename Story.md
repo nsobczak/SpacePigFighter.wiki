@@ -1,4 +1,4 @@
-# Story from user point of view
+# Story: what happens when you launch the game
 
 To launch the game, you need to run the Main class from the spacePigFighter package. What happens next ? That
 is what is described below.
