@@ -7,17 +7,17 @@ is what is described below.
 ## Start the game
 
 Game welcome players.
-• player 1 is invited to choose his animal, enter animal’s pseudo and color (pink by default), his spacecraft’s
+- player 1 is invited to choose his animal, enter animal’s pseudo and color (pink by default), his spacecraft’s
 color (gray by default).
-• player 2 is invited to choose his animal, enter animal’s pseudo and color (pink by default), his spacecraft’s
+- player 2 is invited to choose his animal, enter animal’s pseudo and color (pink by default), his spacecraft’s
 color (gray by default).
 
 ## Part 1 of the game
 
-• launch part1 of the game: space battle. You have to find the right location of the other player’s spacecraft by
+- launch part1 of the game: space battle. You have to find the right location of the other player’s spacecraft by
 entering a position. Each player try to guess turn by turn. You have to be careful, avoid meteorites ! Otherwise
 your pig’s life will decrease.
-• when a player find the other one’s spacecraft, he climbs aboard and it’s time for part 2 of the game.
+- when a player find the other one’s spacecraft, he climbs aboard and it’s time for part 2 of the game.
 
 ## Part 2 of the game
 
